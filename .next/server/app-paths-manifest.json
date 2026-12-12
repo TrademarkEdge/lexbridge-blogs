@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/blog/[id]/route": "app/api/blog/[id]/route.js",
+  "/api/blog/route": "app/api/blog/route.js",
+  "/api/public/blog/[slug]/route": "app/api/public/blog/[slug]/route.js",
+  "/api/public/blog/route": "app/api/public/blog/route.js",
+  "/api/upload/route": "app/api/upload/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js"
+}
