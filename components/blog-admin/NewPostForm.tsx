@@ -104,7 +104,7 @@ export default function NewPostForm({ onPublished }: Props) {
       </div>
 
       <div>
-        <label className={labelClass}>Slug (khali chhorein to title se ban jayega)</label>
+        <label className={labelClass}>Slug (Leave it blank to automatically generate it from the title.)</label>
         <input
           name="slug"
           placeholder="h-1b-document-checklist"
@@ -127,7 +127,7 @@ export default function NewPostForm({ onPublished }: Props) {
       </div>
 
       <div>
-        <label className={labelClass}>Excerpt (khali chhorein to khud ban jayega)</label>
+        <label className={labelClass}>Excerpt (Leave it blank to generate automatically.)</label>
         <textarea
           name="excerpt"
           rows={2}
