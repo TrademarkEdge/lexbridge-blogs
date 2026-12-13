@@ -6,7 +6,7 @@ export async function POST(req: NextRequest) {
   try {
     const { password } = await req.json();
 
-    const expected = process.env.LEXBRODGE_PASSWORD!;
+    const expected = process.env.LEXBRIDGE_PASSWORD!;
     const input = String(password || "");
 
     const a = Buffer.from(input);
