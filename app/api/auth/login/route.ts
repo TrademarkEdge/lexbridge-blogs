@@ -6,7 +6,7 @@ export async function POST(req: NextRequest) {
   try {
     const { password } = await req.json();
 
-    const expected = process.env.IMMIGRA_PASSWORD!;
+    const expected = process.env.LEXBRODGE_PASSWORD!;
     const input = String(password || "");
 
     const a = Buffer.from(input);
@@ -20,7 +20,7 @@ export async function POST(req: NextRequest) {
     }
 
     const secret = new TextEncoder().encode(
-      process.env.IMMIGRA_JWT_SECRET!
+      process.env.LEXBRIDGE_JWT_SECRET!
     );
 
     const token = await new SignJWT({ authenticated: true })
