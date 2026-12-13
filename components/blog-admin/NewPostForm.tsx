@@ -125,7 +125,7 @@ export default function NewPostForm({ onPublished }: Props) {
           className={inputClass}
         />
       </div>
-
+{/* tested */}
       <div>
         <label className={labelClass}>Excerpt (Leave it blank to generate automatically.)</label>
         <textarea
